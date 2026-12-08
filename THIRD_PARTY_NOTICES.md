@@ -33,3 +33,5 @@ Changes: one value per request read through one connection at a time; the
 answers checked (types, units, ranges, bounded lists); setpoints bounded on
 our side (room 5 to 30 °C, hot water 65 °C at most); no schedule, no XMPP,
 no EasyControl, no Nefit.
+
+Bosch and its logo are trademarks of Robert Bosch GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Robert Bosch GmbH.

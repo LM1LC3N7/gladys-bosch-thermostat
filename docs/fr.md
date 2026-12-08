@@ -205,3 +205,5 @@ Le protocole local (clé, AES, chemins, consignes par mode) est porté de
 [bosch-thermostat-client](https://github.com/bosch-thermostat/bosch-thermostat-client-python)
 (Pawel Szafer et contributeurs, licence Apache 2.0) ; voir
 THIRD_PARTY_NOTICES.md.
+
+Bosch et son logo sont des marques de Robert Bosch GmbH. Cette intégration est non officielle, sans lien avec Robert Bosch GmbH ni approuvée par Robert Bosch GmbH.

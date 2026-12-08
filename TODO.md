@@ -157,6 +157,7 @@ to date at the end of every milestone.
 - **Manifest**: `categories: ["climate"]`, `transports: ["local"]`; no
   `keywords` nor `countries` (left out on purpose; would be DE, NL, SE and
   the EU countries where Buderus sells).
+- 2026-12-08 — Logo: permitted; no clause against nominative use on https://www.bosch-homecomfort.com/global/en/legal-notes/ (trademarks are Robert Bosch GmbH property, read there); logo from https://www.bosch-homecomfort.com/global/media/country_pool/register_landingpage/logo/bosch_en_lv_2c_rgb.png (site of Bosch Home Comfort). Holder read on the legal notes.
 
 ## Next
 
